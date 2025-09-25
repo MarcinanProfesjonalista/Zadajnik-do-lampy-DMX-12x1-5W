@@ -1,0 +1,1 @@
+# Zadajnik-do-lampy-DMX-12x1-5W
